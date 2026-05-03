@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+
+# Archivos pesados o generados que NO queremos en el repositorio:
+data/padron.csv
+
+# Logs locales:
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
